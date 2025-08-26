@@ -1,0 +1,48 @@
+plugins {
+    id "com.android.application"
+    // START: FlutterFire Configuration
+    id 'com.google.gms.google-services'
+    // END: FlutterFire Configuration
+    id 'kotlin-android'
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.socialridelate.app"
+    compileSdk = 35 // use fixed number instead of flutter.compileSdkVersion for safety
+    ndkVersion = flutter.ndkVersion
+
+    defaultConfig {
+        applicationId = "com.socialridelate.app"
+        minSdk = 23 // 21+ recommended for Firebase/Google Sign-In
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0"
+
+        multiDexEnabled = true // Optional, prevents crashes in large apps
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildTypes {
+        debug {
+            // Debug build does not need signingConfig
+        }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            signingConfig = signingConfigs.debug // replace with your release keystore for production
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}

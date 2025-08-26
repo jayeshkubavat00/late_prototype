@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "329716551763",
+    "project_id": "lateapp-8783b",
+    "storage_bucket": "lateapp-8783b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329716551763:android:3b65232a89bf14f096f6a6",
+        "android_client_info": {
+          "package_name": "com.socialridelate.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "329716551763-90su0evsgsdg0h8pribni2ajs4akknr9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.socialridelate.app",
+            "certificate_hash": "ee4e8bafa7704529f11e29d41484ec20554a1f0b"
+          }
+        },
+        {
+          "client_id": "329716551763-99gsuunpcq1r0l8upe7oml01mr0buqgn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7NbNzYBwNHStw5iKp5L6CzP_t4G7UQgM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "329716551763-99gsuunpcq1r0l8upe7oml01mr0buqgn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "329716551763-f14g7qcmrivp1sr7s7b4djljn98gj0m7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.socialridelate.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

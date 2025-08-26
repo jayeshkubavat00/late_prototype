@@ -1,0 +1,347 @@
+//------------------------------------
+// 🚗 Trip APIs
+//------------------------------------
+
+// 1️⃣ Create Trip
+// Endpoint: POST /api/trips
+
+Request:
+{
+  "startLocation": "Rajkot",
+  "endLocation": "Ahmedabad",
+  "startTime": "2025-08-21T09:00:00Z",
+  "availableSeats": 3,
+  "pricePerSeat": 250,
+  "vehicleInfo": {
+    "vehicleType": "Car",
+    "vehicleNumber": "GJ-01-AB-1234"
+  }
+}
+
+Response:
+{
+  "success": true,
+  "message": "Trip created successfully",
+  "trip": {
+    "tripId": "trip001",
+    "ownerId": "user123",
+    "startLocation": "Rajkot",
+    "endLocation": "Ahmedabad",
+    "startTime": "2025-08-21T09:00:00Z",
+    "availableSeats": 3,
+    "pricePerSeat": 250,
+    "vehicleInfo": {
+      "vehicleType": "Car",
+      "vehicleNumber": "GJ-01-AB-1234"
+    },
+    "createdAt": "2025-08-20T20:30:00.000Z"
+  }
+}
+
+
+// 2️⃣ Update Trip
+// Endpoint: PUT /api/trips/:tripId
+
+Request:
+{
+  "startTime": "2025-08-21T10:00:00Z",
+  "availableSeats": 2,
+  "pricePerSeat": 300
+}
+
+Response:
+{
+  "success": true,
+  "message": "Trip updated successfully",
+  "trip": {
+    "tripId": "trip001",
+    "ownerId": "user123",
+    "startLocation": "Rajkot",
+    "endLocation": "Ahmedabad",
+    "startTime": "2025-08-21T10:00:00Z",
+    "availableSeats": 2,
+    "pricePerSeat": 300,
+    "vehicleInfo": {
+      "vehicleType": "Car",
+      "vehicleNumber": "GJ-01-AB-1234"
+    },
+    "updatedAt": "2025-08-20T21:00:00.000Z"
+  }
+}
+
+
+// 3️⃣ Delete Trip
+// Endpoint: DELETE /api/trips/:tripId
+
+Response:
+{
+  "success": true,
+  "message": "Trip deleted successfully"
+}
+
+
+// 4️⃣ List Trips
+// Endpoint: GET /api/trips
+
+Response:
+{
+  "success": true,
+  "trips": [
+    {
+      "tripId": "trip001",
+      "ownerId": "user123",
+      "startLocation": "Rajkot",
+      "endLocation": "Ahmedabad",
+      "startTime": "2025-08-21T10:00:00Z",
+      "availableSeats": 2,
+      "pricePerSeat": 300,
+      "vehicleInfo": {
+        "vehicleType": "Car",
+        "vehicleNumber": "GJ-01-AB-1234"
+      }
+    },
+    {
+      "tripId": "trip002",
+      "ownerId": "user456",
+      "startLocation": "Surat",
+      "endLocation": "Vadodara",
+      "startTime": "2025-08-22T08:30:00Z",
+      "availableSeats": 4,
+      "pricePerSeat": 200,
+      "vehicleInfo": {
+        "vehicleType": "Bike",
+        "vehicleNumber": "GJ-05-ZZ-9988"
+      }
+    }
+  ]
+}
+
+//------------------------------------
+// 🚗 Trip APIs
+//------------------------------------
+
+// 1️⃣ Create Trip
+// Endpoint: POST /api/trips
+
+Request:
+{
+  "startLocation": "Rajkot",
+  "endLocation": "Ahmedabad",
+  "startTime": "2025-08-21T09:00:00Z",
+  "availableSeats": 3,
+  "pricePerSeat": 250,
+  "vehicleInfo": {
+    "vehicleType": "Car",
+    "vehicleNumber": "GJ-01-AB-1234"
+  }
+}
+
+Response:
+{
+  "success": true,
+  "message": "Trip created successfully",
+  "trip": {
+    "tripId": "trip001",
+    "ownerId": "user123",
+    "startLocation": "Rajkot",
+    "endLocation": "Ahmedabad",
+    "startTime": "2025-08-21T09:00:00Z",
+    "availableSeats": 3,
+    "pricePerSeat": 250,
+    "vehicleInfo": {
+      "vehicleType": "Car",
+      "vehicleNumber": "GJ-01-AB-1234"
+    },
+    "createdAt": "2025-08-20T20:30:00.000Z"
+  }
+}
+
+
+// 2️⃣ Update Trip
+// Endpoint: PUT /api/trips/:tripId
+
+Request:
+{
+  "startTime": "2025-08-21T10:00:00Z",
+  "availableSeats": 2,
+  "pricePerSeat": 300
+}
+
+Response:
+{
+  "success": true,
+  "message": "Trip updated successfully",
+  "trip": {
+    "tripId": "trip001",
+    "ownerId": "user123",
+    "startLocation": "Rajkot",
+    "endLocation": "Ahmedabad",
+    "startTime": "2025-08-21T10:00:00Z",
+    "availableSeats": 2,
+    "pricePerSeat": 300,
+    "vehicleInfo": {
+      "vehicleType": "Car",
+      "vehicleNumber": "GJ-01-AB-1234"
+    },
+    "updatedAt": "2025-08-20T21:00:00.000Z"
+  }
+}
+
+
+// 3️⃣ Delete Trip
+// Endpoint: DELETE /api/trips/:tripId
+
+Response:
+{
+  "success": true,
+  "message": "Trip deleted successfully"
+}
+
+
+// 4️⃣ List Trips
+// Endpoint: GET /api/trips
+
+Response:
+{
+  "success": true,
+  "trips": [
+    {
+      "tripId": "trip001",
+      "ownerId": "user123",
+      "startLocation": "Rajkot",
+      "endLocation": "Ahmedabad",
+      "startTime": "2025-08-21T10:00:00Z",
+      "availableSeats": 2,
+      "pricePerSeat": 300,
+      "vehicleInfo": {
+        "vehicleType": "Car",
+        "vehicleNumber": "GJ-01-AB-1234"
+      }
+    },
+    {
+      "tripId": "trip002",
+      "ownerId": "user456",
+      "startLocation": "Surat",
+      "endLocation": "Vadodara",
+      "startTime": "2025-08-22T08:30:00Z",
+      "availableSeats": 4,
+      "pricePerSeat": 200,
+      "vehicleInfo": {
+        "vehicleType": "Bike",
+        "vehicleNumber": "GJ-05-ZZ-9988"
+      }
+    }
+  ]
+}
+
+//------------------------------------
+// 🔔 Notifications APIs
+//------------------------------------
+
+// Endpoint: GET /api/notifications
+
+Request:
+{
+  "userId": "user123"
+}
+
+Response:
+{
+  "status": "success",
+  "notifications": [
+    {
+      "notificationId": "noti001",
+      "type": "booking_confirmed",
+      "title": "Your trip booking is confirmed",
+      "message": "You have successfully booked 2 seats in trip trip789.",
+      "isRead": false,
+      "createdAt": "2025-08-20T20:45:00.000Z"
+    },
+    {
+      "notificationId": "noti002",
+      "type": "trip_update",
+      "title": "Trip timing updated",
+      "message": "The trip you booked (trip789) will now start at 6:00 PM instead of 5:30 PM.",
+      "isRead": true,
+      "createdAt": "2025-08-20T19:10:00.000Z"
+    }
+  ]
+}
+
+//------------------------------------
+// 🚗 Trip History APIs (Owner / Driver)
+//------------------------------------
+
+// Endpoint: GET /api/trips/history
+
+Request:
+{
+  "ownerId": "owner123"
+}
+
+Response:
+{
+  "status": "success",
+  "tripHistory": [
+    {
+      "tripId": "trip001",
+      "from": "Rajkot",
+      "to": "Ahmedabad",
+      "date": "2025-08-15",
+      "time": "09:00 AM",
+      "seats": 4,
+      "status": "completed",
+      "createdAt": "2025-08-10T09:30:00.000Z"
+    },
+    {
+      "tripId": "trip002",
+      "from": "Surat",
+      "to": "Vadodara",
+      "date": "2025-08-18",
+      "time": "02:00 PM",
+      "seats": 3,
+      "status": "cancelled",
+      "createdAt": "2025-08-12T14:10:00.000Z"
+    }
+  ]
+}
+
+//------------------------------------
+// 🎟️ Booked History APIs (Passenger)
+//------------------------------------
+
+// Endpoint: GET /api/bookings/history
+
+Request:
+{
+  "userId": "user123"
+}
+
+Response:
+{
+  "status": "success",
+  "bookedHistory": [
+    {
+      "bookingId": "book001",
+      "tripId": "trip001",
+      "from": "Rajkot",
+      "to": "Ahmedabad",
+      "date": "2025-08-15",
+      "time": "09:00 AM",
+      "seatsBooked": 2,
+      "status": "completed",
+      "createdAt": "2025-08-10T09:35:00.000Z"
+    },
+    {
+      "bookingId": "book002",
+      "tripId": "trip002",
+      "from": "Surat",
+      "to": "Vadodara",
+      "date": "2025-08-18",
+      "time": "02:00 PM",
+      "seatsBooked": 1,
+      "status": "cancelled",
+      "createdAt": "2025-08-12T14:20:00.000Z"
+    }
+  ]
+}
